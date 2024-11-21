@@ -3,7 +3,7 @@ Managed by: [kxlieannh](https://github.com/kxlieannh)
 
 Updated 11/21/2024 kxlieannh
 
-# Top Contributors (Based off Commits):
+## Top Contributors (Based off Commits):
 1. [Jabundis6](https://github.com/Jabundis6)
 2. [txmatt](https://github.com/txmattt)
 3. [AleXxGonz](https://github.com/AlexXxGonz)
