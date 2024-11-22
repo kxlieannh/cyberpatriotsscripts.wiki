@@ -4,8 +4,8 @@ Managed by: [kxlieannh](https://github.com/kxlieannh)
 Updated 11/21/2024 kxlieannh
 
 ## Top Contributors (Based off Commits):
-1. [Jabundis6](https://github.com/Jabundis6)
-2. [txmatt](https://github.com/txmattt)
+1. [txmatt](https://github.com/txmattt)
+2. [Jabundis6](https://github.com/Jabundis6)
 3. [AleXxGonz](https://github.com/AlexXxGonz)
 
 We extend our heartfelt appreciation to our top contributors for their outstanding efforts and dedication to improving the CyberPatriot Scripts repository. Your contributions play a crucial role in helping CyberPatriot teams enhance their cybersecurity skills and strengthen system security.
