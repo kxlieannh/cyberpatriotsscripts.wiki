@@ -1,7 +1,7 @@
 # HHS CyberPatriot 2024-2025 GitHub Scripts.
 Managed by: [kxlieannh](https://github.com/kxlieannh)
 
-Updated 11/21/2024 kxlieannh
+Updated 11/22/2024 kxlieannh
 
 ## Top Contributors (Based off Commits):
 1. [txmatt](https://github.com/txmattt)
