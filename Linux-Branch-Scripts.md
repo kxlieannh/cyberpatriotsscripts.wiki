@@ -204,7 +204,7 @@ This Bash script enhances SSH security by disabling root login, enforcing key-ba
 After running the script, confirm the changes by checking the SSH configuration:
 `sudo grep -E "PermitRootLogin|PasswordAuthentication|PubkeyAuthentication" /etc/ssh/sshd_config`
 
-sysupdates.sh
+## sysupdates.sh
 
 
 ### Purpose of Script:
