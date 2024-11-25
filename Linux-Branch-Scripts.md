@@ -151,10 +151,6 @@ This Bash script is designed to configure password policies on a Linux system. I
 
 ## root.sh
 
-Purpose of Script:
-This Bash script enhances SSH security by disabling root login over SSH. Preventing direct root access via SSH minimizes the risk of unauthorized access and brute-force attacks, improving the overall security of the system.
-
-
 ### Purpose of the Script
 This Bash script enhances SSH security by disabling root login over SSH. Preventing direct root access via SSH minimizes the risk of unauthorized access and brute-force attacks, improving the overall security of the system.
 
