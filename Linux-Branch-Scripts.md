@@ -149,7 +149,7 @@ This Bash script is designed to configure password policies on a Linux system. I
 * System Messages: Display progress and confirmation messages during each step.
 * User Prompt: Asks for a username when creating a new user.
 
-root.sh
+## root.sh
 
 Purpose of Script:
 This Bash script enhances SSH security by disabling root login over SSH. Preventing direct root access via SSH minimizes the risk of unauthorized access and brute-force attacks, improving the overall security of the system.
