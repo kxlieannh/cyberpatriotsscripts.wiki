@@ -139,29 +139,6 @@ Secures the shared memory (/run/shm) by mounting it with the noexec and nosuid o
 * Remounts the shared memory with these settings to apply the configuration.
 * Shared memory secured successfully!
 
-## sysupdates.sh
-
-### Script Purpose:
-
-Updates the system by upgrading all installed packages, performing a distribution upgrade, and cleaning up unnecessary packages and files. This ensures the system is running the latest security patches and optimized for performance.
-
-### Use Cases:
-
-* Ensure System is Up-to-Date: Ensures that the system has the latest security patches and updates installed.
-* Meet Security and Stability Requirements: Helps fulfill competition tasks related to system updates and maintenance.
-* Optimize System Performance: Cleans up unused packages and files, improving system efficiency and reducing vulnerabilities.
-
-### Output:
-
-* Updating package lists...
-* Fetches and updates the list of available packages.
-* Upgrading all installed packages...
-* Installs updates for all installed packages.
-* Performing a distribution upgrade...
-* Upgrades the system to the latest distribution release, if applicable.
-* Cleaning up unnecessary packages and files...
-* Removes unnecessary packages and cleans the package cache.
-* System updates complete!
 
 ## userpass.sh
 
@@ -182,4 +159,42 @@ Ensures that all existing users have passwords set and enforces password protect
 * Enforcing password protection for all new users...
 * Modifies `/etc/login.defs` to ensure new users must set a password using SHA512 encryption.
 * All users are now password protected, and new users will be required to set a password.
+
+## autoupdate.sh
+
+### Script Purpose:
+
+Installs and configures unattended-upgrades to automatically apply security updates to the system, ensuring that the system stays up to date with the latest security patches without manual intervention.
+
+### Use Cases:
+
+* Ensure Timely Security Updates: Automatically applies critical security patches, reducing the window of exposure to vulnerabilities.
+* Meet Competition Requirements: Helps fulfill tasks related to keeping the system updated and secured.
+* Maintain System Integrity: Ensures the system remains secure with minimal effort by automating the update process.
+
+### Output:
+
+* Configuring automatic updates...
+* Installs the unattended-upgrades package.
+* Configures it to automatically apply security updates.
+* Automatic updates configured successfully!
+
+## configlog.sh
+
+### Script Purpose:
+
+Installs and configures logrotate to manage and rotate system logs, ensuring that log files do not grow too large and that old logs are archived or deleted. This helps with system performance and maintaining log integrity for security auditing.
+
+### Use Cases:
+
+* Manage Log Files: Prevents log files from becoming too large, ensuring that logs are kept manageable for security auditing and troubleshooting.
+* Meet Security and Compliance Standards: Helps fulfill tasks related to system monitoring and auditing requirements.
+* Improve System Performance: Keeps disk usage under control by rotating and compressing old logs, ensuring system resources are optimized.
+
+### Output:
+
+Configuring log rotation...
+Installs the logrotate package.
+Configures log rotation by running the logrotate command on the default configuration file (/etc/logrotate.conf).
+Log rotation configured successfully!
 
