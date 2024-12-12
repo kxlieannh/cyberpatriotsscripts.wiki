@@ -189,13 +189,13 @@ Apply secure firewall settings to meet competition guidelines efficiently.
 
 * Firewall profile settings displayed at the end of the script, showing the applied configurations.
 
-winlsp.ps1
+## winlsp.ps1
 
-Purpose of Script:
+### Purpose of Script:
 
 This PowerShell script is a comprehensive toolkit for implementing critical security measures on a Windows system. It provides a collection of functions to address key vulnerabilities and enforce system hardening best practices. Designed for system administrators and security professionals, the script automates tedious configuration tasks, ensuring a consistent and secure environment.
 
-Use Cases:
+### Use Cases:
 
 * Hardening Standalone Systems
 
@@ -212,3 +212,48 @@ Quickly lock down systems during incident response scenarios to minimize potenti
 * Preparation for Cybersecurity Competitions
 
 Apply stringent policies to meet competition guidelines, such as those in CyberPatriot.
+
+### Output:
+
+* Disabled Administrator and Guest accounts.
+
+* Blocked Microsoft accounts.
+
+* Renamed Administrator and Guest accounts.
+
+* Restricted blank passwords to console logon.
+
+* Limited media formatting and printer driver installation to admins.
+
+* Disabled SMBv1.
+
+* Restricted CD-ROM access to local users.
+
+* Adjusted logon policies (e.g., CTRL+ALT+DEL required, no last user display).
+
+* Set password expiration warning to 5 days.
+
+* Restricted anonymous network access.
+
+## winrdp.ps1
+
+### Purpose of Script
+
+The script is used to enable or disable Remote Desktop Protocol (RDP) on a Windows machine by modifying a registry key.
+
+### Use cases
+
+* Enable RDP: When remote administration or troubleshooting is required, and you need to allow access to the system using Remote Desktop.
+
+* Disable RDP: To enhance security by preventing remote access when it is not required.
+
+### Output:
+
+Enable RDP:
+Displays a confirmation message that the registry key has been successfully added.
+Example: `The operation completed successfully.`
+
+Disable RDP:
+Displays a confirmation message that the registry key has been successfully added.
+Example: `The operation completed successfully.`
+
