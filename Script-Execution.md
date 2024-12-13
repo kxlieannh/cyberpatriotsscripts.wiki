@@ -8,7 +8,9 @@ Navigate or Search for our repository ( kxlieannh/cyberpatriotscripts )
 ￼
 Go to your branch (Depending if your on windows or linux)
 
-Executing on Windows:  Open Powershell ISE (Open as Administrator)
+## Executing on Windows:
+
+  Open Powershell ISE (Open as Administrator)
 
 Navigate to File in the top left corner
 
