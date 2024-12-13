@@ -257,3 +257,31 @@ Disable RDP:
 Displays a confirmation message that the registry key has been successfully added.
 Example: `The operation completed successfully.`
 
+## autotaskscan.ps1
+
+### Purpose of Script
+
+This PowerShell script is designed to create and register a scheduled task that runs a custom script (ProcessScan.ps1) every hour. Below are details about its purpose, use cases, and output:
+
+Use Cases
+
+* Monitoring System Processes:
+
+Regularly checks for abnormal or unauthorized processes that might indicate malware or unauthorized activity.
+
+* Incident Response:
+
+Automates a first layer of detection, complementing other security tools in identifying anomalies.
+
+* Forensic Data Collection:
+
+Captures process details for analysis during specific time intervals to track trends or suspicious patterns.
+
+* Routine Maintenance:
+
+Ensures compliance with organizational policies by flagging non-compliant processes.
+
+* CyberPatriot or Similar Competitions:
+
+Enforces best practices by ensuring continuous monitoring of a competition environment.
+
